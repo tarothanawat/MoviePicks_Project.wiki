@@ -11,4 +11,4 @@ MoviePicks is a movie-finding and analysis app that helps users find movies they
 [Sequence Diagram](https://github.com/tarothanawat/MoviePicks_Project/blob/main/Sequence%20diagram.png)
 
 ## Source 
-[Kaggle dataset](https://www.kaggle.com/datasets/ur
+[Kaggle dataset](https://www.kaggle.com/datasets/ursmaheshj/top-10000-popular-movies-tmdb-05-2023)
